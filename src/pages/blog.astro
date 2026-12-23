@@ -1,4 +1,5 @@
 ---
+const pageTitle = "My Astro Blog";
 ---
 
 <html lang="en">
@@ -8,13 +9,19 @@
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>{pageTitle}</title>
 	</head>
 	<body>
         <a href="/">Home</a>
-		<h1>My Astro site</h1>
+		<h1>{pageTitle}</h1>
         <h2>My Blog</h2>
         <p>This is my third page. I think I'm getting the hang of astro</p>
 		<a href="/about/">About</a>
+        
+        <figcaption> <ul>
+      <li><a href="/posts/post-1/">Post 1</a></li>
+      <li><a href="/posts/post-2/">Post 2</a></li>
+      <li><a href="/posts/post-3/">Post 3</a></li>
+    </ul></figcaption>
 	</body>
 </html>
